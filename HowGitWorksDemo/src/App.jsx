@@ -7,6 +7,7 @@ import './App.css'
 function App() {
   const [count, setCount] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
+  const [isVisible2, setIsVisible2] = useState(false);
 
   return (
     <>
@@ -20,14 +21,15 @@ function App() {
       {count && (
         <div style={{ marginTop: '16px' }}>
           <img 
-            src="https://irp.cdn-website.com/52609b29/dms3rep/multi/opt/image_Jesus+Christ_full+body-640w.jpg" 
+            src="https://i.pinimg.com/736x/93/5e/10/935e1050b39a3563562a403acc1055c6.jpg" 
             alt="Jesus" 
+            className="pictureSize"
           />
         </div>
       )}
     </div>
 
-      <div>
+    <div>
       <button onClick={() => setIsVisible(!isVisible)}>
         {isVisible ? 'Hide' : 'Martin Luther'}
       </button>
@@ -37,10 +39,28 @@ function App() {
           <img 
             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrdHzM7IGLj4zFp7tArHaqPAkSbJtUvL15_orTCx2Drw&s=10" 
             alt="Martin" 
+            className="pictureSize"
           />
         </div>
       )}
     </div>
+
+    <div>
+      <button onClick={() => setIsVisible2(!isVisible2)}>
+        {isVisible2 ? 'Hide' : 'John Calvin'}
+      </button>
+
+      {isVisible2 && (
+        <div style={{ marginTop: '16px' }}>
+          <img 
+            src="https://hips.hearstapps.com/hmg-prod/images/john-calvin-gettyimages-51246861.jpg?crop=1xw:1.0xh;center,top&resize=1200:*" 
+            alt="John" 
+            className="pictureSize"
+          />
+        </div>
+      )}
+    </div>
+
 
     </>
   )

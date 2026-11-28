@@ -17,6 +17,13 @@
   }
 }
 
+.pictureSize 
+{
+  width: 600px;
+  height: 500px;
+  object-fit: contain;
+}
+
 .hero {
   position: relative;
 
