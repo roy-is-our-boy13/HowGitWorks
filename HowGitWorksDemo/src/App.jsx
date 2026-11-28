@@ -8,6 +8,8 @@ function App() {
   const [count, setCount] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const [isVisible2, setIsVisible2] = useState(false);
+  const [isVisible3, setIsVisible3] = useState(false);
+  const [isVisible4, setIsVisible4] = useState(false);
 
   return (
     <>
@@ -15,7 +17,7 @@ function App() {
   
   <div>
       <button onClick={() => setCount(!count)}>
-        {count ? 'Hide' : 'Jesus'}
+        {count ? 'Hide' : 'Jesus of Nazareth'}
       </button>
 
       {count && (
@@ -61,9 +63,41 @@ function App() {
       )}
     </div>
 
+  <div>
+      <button onClick={() => setIsVisible3(!isVisible3)}>
+        {isVisible3 ? 'Hide' : 'St. Nicholas'}
+      </button>
+
+      {isVisible3 && (
+        <div style={{ marginTop: '16px' }}>
+          <img 
+            src="https://as1.ftcdn.net/v2/jpg/00/65/21/88/1000_F_65218860_tkYa9WRlVtjPEIevVnPJlseKJVroX7eG.jpg" 
+            alt="Nick" 
+            className="pictureSize"
+          />
+        </div>
+      )}
+    </div>
+
+    <div>
+      <button onClick={() => setIsVisible4(!isVisible4)}>
+        {isVisible4 ? 'Hide' : 'St Michael the Archangel'}
+      </button>
+
+      {isVisible4 && (
+        <div style={{ marginTop: '16px' }}>
+          <img 
+            src="https://i.etsystatic.com/9741580/r/il/65db01/2250318656/il_fullxfull.2250318656_o1by.jpg" 
+            alt="Mike" 
+            className="pictureSize"
+          />
+        </div>
+      )}
+    </div>
 
     </>
   )
 }
 
 export default App
+
