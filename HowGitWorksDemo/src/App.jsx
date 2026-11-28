@@ -12,20 +12,7 @@ function App() {
   return (
     <>
       <h1 className="page-title">Picture Character</h1>
-      <div>
-      <button onClick={() => setIsVisible(!isVisible)}>
-        {isVisible ? 'Hide Picture' : 'Show Picture'}
-      </button>
-
-      {isVisible && (
-        <div style={{ marginTop: '16px' }}>
-          <img 
-            src="https://placeholder.com" 
-            alt="Pop-up preview" 
-          />
-        </div>
-      )}
-    </div>
+  
 
     </>
   )
