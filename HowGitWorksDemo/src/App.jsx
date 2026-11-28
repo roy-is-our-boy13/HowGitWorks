@@ -95,6 +95,22 @@ function App() {
       )}
     </div>
 
+    <div>
+      <button onClick={() => setIsVisible4(!isVisible4)}>
+        {isVisible4 ? 'Hide' : 'St Michael the Archangel'}
+      </button>
+
+      {isVisible4 && (
+        <div style={{ marginTop: '16px' }}>
+          <img 
+            src="https://i.etsystatic.com/9741580/r/il/65db01/2250318656/il_fullxfull.2250318656_o1by.jpg" 
+            alt="Mike" 
+            className="pictureSize"
+          />
+        </div>
+      )}
+    </div>
+
     </>
   )
 }
